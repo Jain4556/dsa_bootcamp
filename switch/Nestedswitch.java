@@ -8,29 +8,28 @@ public class Nestedswitch {
 
         switch (empID) {
             case 1:
-            System.out.println("kunal");
+                System.out.println("kunal");
                 break;
             case 2:
-            System.out.println("sunil");
+                System.out.println("sunil");
                 break;
             case 3:
-            System.out.println("Emp number 3");
-            switch (department) {
-                case "IT":
-                    System.out.println("IT Department");
-                    break;
-                case "Management":
-                    System.out.println("Management Department");
-                    break;
-            
-                default:
-                System.out.println("No department entered ");
-            }
-            break;
-                
-        
+                System.out.println("Emp number 3");
+                switch (department) {
+                    case "IT":
+                        System.out.println("IT Department");
+                        break;
+                    case "Management":
+                        System.out.println("Management Department");
+                        break;
+
+                    default:
+                        System.out.println("No department entered ");
+                }
+                break;
+
             default:
-            System.out.println("Enter correct EmpID");
+                System.out.println("Enter correct EmpID");
                 break;
         }
     }
